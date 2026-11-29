@@ -17,9 +17,6 @@
 
 ### 👤 Sobre
 
-> *"Pipelines confiáveis, dados bem modelados e IA aplicada a problemas reais."*  
-> *"Reliable pipelines, well-modeled data and AI applied to real problems."*
-
 Estudante de **Ciência de Dados e Inteligência Artificial** no **CESAR School** (formatura prevista: 2027), construindo projetos na interseção entre **Engenharia de Dados, Analytics e IA**. Foco em estruturar pipelines confiáveis, transformar dados brutos em informação útil e explorar aplicações inteligentes com LLMs.
 
 *Data Science & AI student at CESAR School (expected 2027), building projects at the intersection of Data Engineering, Analytics and AI.*
@@ -77,19 +74,6 @@ Estudante de **Ciência de Dados e Inteligência Artificial** no **CESAR School*
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>PL Analytics Pro</h4>
-      <p>
-        Dashboard de analytics da Premier League com pipeline ELT, dados da API football-data.org e um assistente de IA que converte linguagem natural em SQL.<br/><br/>
-        <em>Premier League analytics dashboard with an ELT pipeline and a natural-language-to-SQL AI assistant.</em>
-      </p>
-      <img src="https://img.shields.io/badge/DuckDB-0F1B33?style=flat-square&logo=duckdb&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Streamlit-0F1B33?style=flat-square&logo=streamlit&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Docker-0F1B33?style=flat-square&logo=docker&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Plotly-0F1B33?style=flat-square&logo=plotly&logoColor=60A5FA" />
-      <br/><br/>
-      <a href="https://github.com/Tavarezzzz/PL-Analytics-Pro"><img src="https://img.shields.io/badge/Ver_projeto-2563EB?style=for-the-badge" alt="Ver projeto" /></a>
-    </td>
-    <td width="50%" valign="top">
       <h4>Boston Rides — ELT Project</h4>
       <p>
         Pipeline ELT de ponta a ponta sobre dados de corridas de Boston, com foco em modelagem e transformação de dados.<br/><br/>
@@ -106,14 +90,18 @@ Estudante de **Ciência de Dados e Inteligência Artificial** no **CESAR School*
     <td colspan="2" valign="top">
       <h4>Nexus Data — APS Recife</h4>
       <p>
-        Projeto acadêmico do CESAR School (Equipe 2) com painel interativo em Streamlit para análise de dados da cidade do Recife.<br/><br/>
-        <em>CESAR School team project with an interactive Streamlit dashboard for Recife city data analysis.</em>
+        Dados sintéticos da Atenção Primária do Recife para visualizar os indicadores por quadrimestre em um mapa dos distritos sanitários, com validação estatística, painel interativo em Streamlit e modelo de ML que ajuda equipes com baixo preenchimento de campos de equidade. Projeto 3 – Dados, CESAR School. <br/><br/>
+        <em>Synthetic primary-care data for Recife to visualize indicators by four-month period on a health-district map, with statistical validation, an interactive Streamlit dashboard and an ML model that helps teams with low completion of equity fields. Data Project 3, CESAR School.</em>
       </p>
       <img src="https://img.shields.io/badge/Streamlit-0F1B33?style=flat-square&logo=streamlit&logoColor=60A5FA" />
       <img src="https://img.shields.io/badge/Python-0F1B33?style=flat-square&logo=python&logoColor=60A5FA" />
       <img src="https://img.shields.io/badge/Pandas-0F1B33?style=flat-square&logo=pandas&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/PostgreSQL-0F1B33?style=flat-square&logo=postgresql&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/scikit--learn-0F1B33?style=flat-square&logo=scikitlearn&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/MLflow-0F1B33?style=flat-square&logo=mlflow&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/Docker-0F1B33?style=flat-square&logo=docker&logoColor=60A5FA" />
       <br/><br/>
-      <a href="https://github.com/RedAkasha/nexus-data-aps-recife"><img src="https://img.shields.io/badge/Ver_projeto-2563EB?style=for-the-badge" alt="Ver projeto" /></a>
+      <a href="https://github.com/RedAkasha/nexus-data-aps-recife.git"><img src="https://img.shields.io/badge/Ver_projeto-2563EB?style=for-the-badge" alt="Ver projeto" /></a>
     </td>
   </tr>
 </table>
