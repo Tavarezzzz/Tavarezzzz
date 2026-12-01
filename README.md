@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/leandro-tavarez" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0F1B33?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/leandro-tavarez" target="_blank"><img src="https://img.shields.io/badge/Linkedin-0F1B33?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="Linkedin" /></a>
 &nbsp;
-<a href="https://github.com/Tavarezzzz" target="_blank"><img src="https://img.shields.io/badge/GitHub-0F1B33?style=for-the-badge&logo=github&logoColor=60A5FA" alt="GitHub" /></a>
+<a href="https://www.youtube.com/@TavarezzzS/videos" target="_blank"><img src="https://img.shields.io/badge/Youtube-0F1B33?style=for-the-badge&logo=youtube&logoColor=60A5FA" alt="Youtube" /></a>
 &nbsp;
 
 </div>
@@ -35,32 +35,38 @@ Estudante de **Ciência de Dados e Inteligência Artificial** no **CESAR School*
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong>Engenharia de Dados & Cloud</strong><br/><br/>
+      <strong>Engenharia de Dados</strong><br/><br/>
       <img src="https://img.shields.io/badge/Python-0F1B33?style=flat-square&logo=python&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/Pandas-0F1B33?style=flat-square&logo=pandas&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/Numpy-0F1B33?style=flat-square&logo=numpy&logoColor=60A5FA" />
       <img src="https://img.shields.io/badge/SQL-0F1B33?style=flat-square&logo=postgresql&logoColor=60A5FA" />
       <img src="https://img.shields.io/badge/Airflow-0F1B33?style=flat-square&logo=apacheairflow&logoColor=60A5FA" />
       <img src="https://img.shields.io/badge/DuckDB-0F1B33?style=flat-square&logo=duckdb&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Docker-0F1B33?style=flat-square&logo=docker&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/AWS-0F1B33?style=flat-square&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Google_Cloud-0F1B33?style=flat-square&logo=googlecloud&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Linux-0F1B33?style=flat-square&logo=linux&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/FastAPI-0F1B33?style=flat-square&logo=fastapi&logoColor=60A5FA" />
     </td>
     <td width="50%" valign="top">
-      <strong>IA, ML & Analytics</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Pandas-0F1B33?style=flat-square&logo=pandas&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/NumPy-0F1B33?style=flat-square&logo=numpy&logoColor=60A5FA" />
+      <strong>IA, Machine Learning & Agentes</strong><br/><br/>
       <img src="https://img.shields.io/badge/LangChain-0F1B33?style=flat-square&logo=langchain&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Streamlit-0F1B33?style=flat-square&logo=streamlit&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Plotly-0F1B33?style=flat-square&logo=plotly&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Power_BI-0F1B33?style=flat-square&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/LLMs-0F1B33?style=flat-square&logo=openai&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/RAG-0F1B33?style=flat-square&logo=60A5FA" />
+      <img src="https://img.shields.io/badge/scikit--learn-0F1B33?style=flat-square&logo=scikitlearn&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/MLflow-0F1B33?style=flat-square&logo=mlflow&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/PyTorch-0F1B33?style=flat-square&logo=pytorch&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/TensorFlow-0F1B33?style=flat-square&logo=tensorflow&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/Keras-0F1B33?style=flat-square&logo=keras&logoColor=60A5FA" />
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <strong>Ferramentas & Workflow</strong><br/><br/>
+      <strong>Cloud, DevOps & Workflow</strong><br/><br/>
+      <img src="https://img.shields.io/badge/AWS-0F1B33?style=flat-square&logo=amazonaws&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/GCP-0F1B33?style=flat-square&logo=googlecloud&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/Docker-0F1B33?style=flat-square&logo=docker&logoColor=60A5FA" />
       <img src="https://img.shields.io/badge/Git-0F1B33?style=flat-square&logo=git&logoColor=60A5FA" />
       <img src="https://img.shields.io/badge/GitHub_Actions-0F1B33?style=flat-square&logo=githubactions&logoColor=60A5FA" />
-      <img src="https://img.shields.io/badge/Excel-0F1B33?style=flat-square&logoColor=60A5FA" />
+      <img src="https://img.shields.io/badge/CI%2FCD-0F1B33?style=flat-square&logo=60A5FA" />
+      <img src="https://img.shields.io/badge/Linux-0F1B33?style=flat-square&logo=linux&logoColor=60A5FA" />
+    </td>
     </td>
   </tr>
 </table>
