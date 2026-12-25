@@ -129,16 +129,15 @@ Estudante de **Ciência de Dados e Inteligência Artificial** no **CESAR School*
   <img src="https://streak-stats.demolab.com?user=Tavarezzzz&theme=dark&hide_border=false&border=1E3A6E&background=0D1117&ring=2563EB&currStreakLabel=60A5FA&currStreakNum=60A5FA&fire=6EE7B7&sideNums=E6EDF3&sideLabels=8B949E" height="145" alt="GitHub Streak" />
 </div>
 
-<br/>
+### 📈 GitHub Contributions
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tavarezzzz&theme=github-compact&bg_color=0D1117&color=60A5FA&line=2563EB&point=E6EDF3&hide_border=true&area=true&area_color=2563EB" width="100%" alt="Activity Graph" />
-</div>
-
-<br/>
+<a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
+  <picture>
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=Tavarezzzz&color=7c3aed&theme=dark&mode=mono&preset=githubblue&animate=true&emptyColor=filled" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=Tavarezzzz&color=7c3aed&theme=light&mode=mono&preset=githubblue&animate=true&emptyColor=filled" media="(prefers-color-scheme: light)" />
+    <img src="https://gitcolors.vercel.app/api/svg?username=Tavarezzzz&color=7c3aed&theme=light&mode=mono&preset=githubblue&animate=true&emptyColor=filled" width="846" height="132" style="height:auto" />
+  </picture>
+</a>
 
 ---
 
-<div align="center">
-  <sub>Aberto a oportunidades de estágio e júnior em Engenharia de Dados · Open to Data Engineering internship &amp; junior roles</sub>
-</div>
